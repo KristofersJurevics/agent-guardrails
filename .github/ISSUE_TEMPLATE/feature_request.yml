@@ -1,0 +1,27 @@
+name: Feature request
+description: A new check, a policy option, or an integration with an agent framework.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Which tool call gets through today, or what can't you express in a policy? An example call helps.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: The policy field, check or adapter you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: legit
+    attributes:
+      label: Legitimate calls that must keep working
+      description: A few allowed calls that look similar. These become tests.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
