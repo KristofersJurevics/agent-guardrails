@@ -1,6 +1,6 @@
 # Agent Guardrails: Authorization for LLM Tool Calls
 
-![ci](https://github.com/Saivignesh-1177/agent-guardrails/actions/workflows/ci.yml/badge.svg)
+![ci](https://github.com/Saivignesh-1177/agent-guardrails/actions/workflows/ci.yml/badge.svg) [![license](https://img.shields.io/github/license/Saivignesh-1177/agent-guardrails)](LICENSE)
 
 **Premise:** you can't stop every prompt injection, so assume the agent *will* be hijacked and limit what a
 hijacked agent can do. The model only **proposes** tool calls. This policy layer decides, using only policy,
